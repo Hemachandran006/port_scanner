@@ -21,7 +21,7 @@ import json
 from typing import List, Tuple, Optional
 
 DEFAULT_START_PORT = 1
-DEFAULT_END_PORT = 1024
+DEFAULT_END_PORT = 65535
 
 def parse_ports(portspec: Optional[str], start: int, end: int) -> List[int]:
     """
@@ -200,4 +200,5 @@ def main(argv=None):
         return 130
 
 if __name__ == "__main__":
+
     sys.exit(main())
